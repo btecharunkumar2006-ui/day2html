@@ -1,0 +1,76 @@
+/* General Page */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main Heading */
+h1 {
+    color: white;
+    text-align: center;
+    background-color: #1e3c72;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Section Headings */
+h2, h3 {
+    color: #1e3c72;
+    border-left: 5px solid #00b894;
+    padding-left: 10px;
+}
+
+/* Paragraph */
+p {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* List */
+ul {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* Form */
+form {
+    background: white;
+    padding: 20px;
+    width: 350px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+/* Input Fields */
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+/* Button */
+button {
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0b5ed7;
+}
